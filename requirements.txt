@@ -1,1 +1,2 @@
-Minimum balance : 5000
+
+Updated balance : 10000
